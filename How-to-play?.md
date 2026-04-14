@@ -1,0 +1,9 @@
+<img width="1442" height="579" alt="01_room" src="https://github.com/user-attachments/assets/61e70fa1-7bb8-4df4-9f4e-1183c44688ef" />
+<img width="1442" height="491" alt="02_pin" src="https://github.com/user-attachments/assets/00af5d4d-2199-4381-a3f2-6fe2b80a4d30" />
+<img width="1442" height="491" alt="03_game_type" src="https://github.com/user-attachments/assets/3c3b6220-afa4-4f70-894b-2de5061de5d5" />
+<img width="1442" height="626" alt="04_pickplayer" src="https://github.com/user-attachments/assets/e46cefdc-91e2-4e21-a4d7-b7a8ce8bd03c" />
+<img width="1442" height="519" alt="05_enter_name" src="https://github.com/user-attachments/assets/6617eea3-8a26-4b14-9ed1-e6ae5daef54b" />
+<img width="1442" height="541" alt="06_happy" src="https://github.com/user-attachments/assets/ce8cc59c-c2b8-429c-beb7-4e40b31a222d" />
+<img width="1442" height="1170" alt="07_answerquiz" src="https://github.com/user-attachments/assets/7f1fa5e5-88c0-4316-8e85-56a5b0b0a9a9" />
+<img width="1442" height="989" alt="08_live_one" src="https://github.com/user-attachments/assets/a1fc7167-d922-4de1-a958-be43e5c2589c" />
+<img width="1442" height="984" alt="live_two" src="https://github.com/user-attachments/assets/a418ad54-99a3-4aed-8971-41a567b0d95a" />
